@@ -35,7 +35,9 @@ Ikastaro honen bidez, elektronika digitalean trebatuko zara eta zirkuitu digital
 ## 2.  Mikrotxipen barnean murgiltzen 
 
 Edozein aparatu elektronikok zirkuitu elektronikoak dauzka barnean. Hainbat osagaik eta konektorek osatzen dute zirkuitu elektronikoa. Osagai eta konektore horiek soldatuta daude zirkuitu inprimatu-plaka batean, PCB batean. Plaka horren kolorea berdea izan ohi da.
+
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/producto-cto-electronico.png)
+
 Osagai elektroniko horien artean, zirkuitu integratuak edo mikrotxipak daude. Mikrotxipa XX. mendeko asmakizun teknologiko inportanteena da, egungo garapen teknologikoa txipari esker eman baita. 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/cto-electronico-microchip.png)
 Baina, nolakoak dira txipak? Eta zer dute txipek barnean? Txipa “Kapsulatu” izeneko plastikozko karkasa batek estali eta babestu egiten du. Karkasa edo gorputz horretatik burdinazko hankatxoak ateratzen dira. Hankatxo horiek lotuta daude txiparen gorputzarekin kupre pizten bidez eta hankatxoak PCB plakan soltatuta daude. 
@@ -49,5 +51,6 @@ Horrenbestez, erdieroale eta metal-oxidoen arteko loturek osatzen dute transisto
 Eta azkenik, maila baxuenean, silizio atomoa dugu, egungo elektronikaren oinarrizko elementua.
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/silice-structure-atom.png)
 Irudian, murgiltze bidaiaren laburpena duzue :-)
+
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/producto-atomo.jpg)
 
