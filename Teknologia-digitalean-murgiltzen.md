@@ -2,7 +2,7 @@
 
 Aro digitala da gurea. Ez dago zalantzarik. Gure gizartea erabat digitala da. Izan ere, egunero, hamaika aparatu elektroniko erabiltzen ditugu: telebista, irratia, telefono mugikorra eta ordenagailua, esaterako. Horiek guztiek zirkuitu digitalak dituzte barnean. 
 
-Baina, zer esan nahi du digitala izateak? Zertan datza izaera digitala? Mundu digitalean, dena zenbakiekin dago lotuta eta informazio guzti-guztia zenbakien bidez adierazten da. Horrela, telebistako irudiak eta audioak eta telefono mugikorretako aplikazioak (App-ak) ez ezik interneten bidez bidaltzen ditugun dokumentuak eta fitxategiak ere zenbakiak baino ez dira.
+Baina, zer esan nahi du digitala izateak? Zertan datza izaera digitala? Mundu digitalean, dena zenbakiekin dago lotuta eta informazio guzti-guztia zenbakien bidez adierazten da. Horrela, telebistako irudiak eta audioak, eta telefono mugikorretako aplikazioak (App-ak) ez ezik, interneten bidez bidaltzen ditugun dokumentuak eta fitxategiak ere zenbakiak baino ez dira.
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/mundo-digital.png)
 Internet komunikatzeko sare digitala da. Zer esan nahi du sare digitala izateak? Dagoeneko asmatu duzu, ezta? Sare-digitalek zenbakiekin egiten dute lan, eta soilik zenbakiekin! Internetek hiru oinarrizko eragiketa egiten ditu:  zenbakiak garraiatu, gorde eta aldatu.
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/Internet-numeros.png)
