@@ -30,3 +30,22 @@ Aurreko guztia kontuan hartuta eta laburbilduz, zirkuitu digitalek hauxe besteri
 
 Ikastaro honen bidez, elektronika digitalean trebatuko zara eta zirkuitu digitalak diseinatzeko gai izango zara. Zure txipak egiten ikasi nahi al duzu? Hala bada, has gaitezen!
 
+## 2.  Mikrotxipen barnean murgiltzen 
+
+Edozein aparatu elektronikok zirkuitu elektronikoak dauzka barnean. Hainbat osagaik eta konektorek osatzen dute zirkuitu elektronikoa. Osagai eta konektore horiek soldatuta daude zirkuitu inprimatu-plaka batean, PCB batean. Plaka horren kolorea berdea izan ohi da.
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/producto-cto-electronico.png)
+Osagai elektroniko horien artean, zirkuitu integratuak edo mikrotxipak daude. Mikrotxipa XX. mendeko asmakizun teknologiko inportanteena da, egungo garapen teknologikoa txipari esker eman baita. 
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/cto-electronico-microchip.png)
+Baina, nolakoak dira txipak? Eta zer dute txipek barnean? Txipa “Kapsulatu” izeneko plastikozko karkasa batek estali eta babestu egiten du. Karkasa edo gorputz horretatik burdinazko hankatxoak ateratzen dira. Hankatxo horiek lotuta daude txiparen gorputzarekin kupre pizten bidez eta hankatxoak PCB plakan soltatuta daude. 
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/microchip-microchip-interior.png)
+Txiparen erdian dadoa dago eta dado horren barnean dago berezko zirkuitu elektronikoa. Irudian ikusten den moduan, dadoa oso atal txikia da. (Dadoaren irudi handitua 54/74 proiektukoa da.)
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/dip14-die.png)
+Dadoa, era berean, oso txikiak diren hainbat transistorez osatuta dago eta metalezko pisten bidez lotzen dira. Egun, CMOS teknologiaren bidez fabrikatzen dira. 
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/die-cmos.png)
+Horrenbestez, erdieroale eta metal-oxidoen arteko loturek osatzen dute transistorea. Erdieroale horiek transistorearen atal inportanteenak dira. Bi motatako erdieroaleak daude, P eta N. Erdieroaleen arteko loturak ematen dizkio transistoreari berezko ezaugarriak. Erdieroalearen barneko egitura silizio kristal-sareek osatzen dute. 
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/cmos-silice-structure.png)
+Eta azkenik, maila baxuenean, silizio atomoa dugu, egungo elektronikaren oinarrizko elementua.
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/silice-structure-atom.png)
+Irudian, murgiltze bidaiaren laburpena duzue :-)
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/producto-atomo.jpg)
+
