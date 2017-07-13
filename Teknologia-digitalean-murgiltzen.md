@@ -21,11 +21,11 @@ Esan bezala, zirkuitu elektroniko digitalak mikrotxipen barnean daude eta zenbak
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/microchip-numeros.png)
 
 Dakizuenez, zenbakiak adierazteko hainbat sistema daude: hamartarra, bitarra, hamaseitarra, eta abar...Gure egunerokoan, adierazpen hamartarra erabiltzen dugu eta sistema horrek 10 digitu erabiltzen ditu: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Sistema digitaletan aldiz, adierazpen bitarra erabiltzen da eta  2 digitu soilik erabiltzen dira: 0a eta 1a.
-
-Beraz, zenbaki guztiak 0 eta 1 digituen bidez adieraz daitezke. Informazio guzti-guztia 0 eta 1 digituen bidez ematen da!
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/numeros-decimal-binario.png)
-Adierazpen bitarraren digitu bakoitzari “bit” esaten diogu. Bit bakoitzak bi balio izan ditzake: 0a edo 1a. Eta bitaren balio hori hainbat erara uler daiteke: piztuta edo itzalita, egia edo gezurra, zuria edo beltza, ying edo yang, Epi edo Blas :-)
+Beraz, zenbaki guztiak 0 eta 1 digituen bidez adieraz daitezke. Informazio guzti-guztia 0 eta 1 digituen bidez ematen da!
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/microchip-numeros-binario.png)
+Adierazpen bitarraren digitu bakoitzari “bit” esaten diogu. Bit bakoitzak bi balio izan ditzake: 0a edo 1a. Eta bitaren balio hori hainbat erara uler daiteke: piztuta edo itzalita, egia edo gezurra, zuria edo beltza, ying edo yang, Epi edo Blas :-)
+
 Aurreko guztia kontuan hartuta eta laburbilduz, zirkuitu digitalek hauxe besterik ez dute egiten: bit-ak aldatu, garraiatu eta gorde.
 
 Ikastaro honen bidez, elektronika digitalean trebatuko zara eta zirkuitu digitalak diseinatzeko gai izango zara. Zure txipak egiten ikasi nahi al duzu? Hala bada, has gaitezen!
