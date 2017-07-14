@@ -10,4 +10,4 @@
       *  [4.maila: Transistorea](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/wiki/Teknologia-digitalean-murgiltzen#4-transistorea)
       *  5.maila: Ate logikoak
       *  6.maila: Mikroprozesadorea
-      *  7.maila: softwarea
+      *  7.maila: Softwarea
