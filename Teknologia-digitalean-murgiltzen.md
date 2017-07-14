@@ -54,3 +54,74 @@ Irudian, murgiltze bidaiaren laburpena duzue :-)
 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/producto-atomo.jpg)
 
+## 3. Adierazpen mailak
+
+Zientzia eta teknologian, sistema konplexuen azterketa hainbat mailatan egiten da. Horrela, maila zehatz bat azter eta uler dezakegu, gainontzekoak alde batera utzita.
+
+Hortaz, sistema elektronikoak 7 mailatan banatuko ditugu; lehenengo maila atomoari dagokio eta azkena softwareari. 
+
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/Niveles-atomo-software.png)
+
+### 1. Maila: Silizio atomoa
+
+Silizioa elektronikaren oinarrizko elementua da. Horregatik kokatzen dugu maila baxuenean. Atomoaren azpitik, partikula azpiatomikoak badaude baina elektronikaren oinarriak ulertzeko ez dugu horien azterketa egin beharrik. Dakizuen bezalaxe, zientzian, fisika eta kimikaren adarrek ikertzen dituzte atomoak. 
+
+Azpiko irudian, silizio atomoaren egitura adierazten da. 
+
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/Atomo-si.png)
+
+Silizioaren egitura honako hau da: atomoaren nukleoan 14 protoi eta 14 neutroi daude; kanpoaldean, P motako 4 orbital daude eta orbital bakoitzak elektroi-libre bana du. Silizio atomoak libre dituen lau elektroi horiek erraz partekatuko ditu beste atomo batzuekin.
+
+Silizio atomoaren 3D modeloa deskargatu eta zabal dezakezu FreeCad erabilita.
+
+### 2. Materialak. Silizio-kristalak
+
+Aurretik ikusi dugunez, azken geruzetan dauden lau elektroi horiek beste atomo batzuekin parteka daitezke, lotura kobalenteak eratuta. 
+
+Jakina denez, atomoen egoerarik egonkorrena azken geruzan zortzi elektroi izatea da. Horretarako, atomo bakoitzak bere lau elektroiak konpartitzen ditu inguruko beste lau atomoekin, eta horietako bakoitzetik bana hartu. Horrela, zortzi elektroi ditu atomoak, beste atomoekin banaturik bada ere. Lotura bakoitzeko bi elektroi horiek adar horretatik mugitzen dira, haien bi jabeen artean. Lotura mota horri lotura kobalente deritzo. 
+
+Horrenbestez, silizio atomoak elkartu egiten dira silizio-kristalak eratzeko. Silizio-kristalak tetraedro itxura du eta 5 atomo ditu bere barnean, atomo bat erdian eta beste laurak tetraedroaren ertzeetan.
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red1.png)
+Silizio-kristala, kubo baten barnean adieraziz gero, honako hau ikusiko genuke:
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red2.png)
+Kristalaren oinarrizko egitura errepikatu egiten da hiru dimentsioetan, kristal handiagoak osatzeko. 
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red3.png)
+Egoera solidoaren fisikak aztertzen ditu material solidoak.
+
+Kristal sarearen 3D modeloa deskarga eta zabal dezakezu FreeCad erabilita.
+
+### 3. Erdieroaleak
+
+Silizio-kristal puruak isolatzaileak dira, hau da, ez dute korronte elektrikoa eroaten uzten. Kristalaren elektroi guztiak konpartitu egiten dira ondoko atomoekin eta ez dago mugitzeko karga askerik. Ondorioz, ez da korronte elektrikorik sortuko.
+Silizio-kristalen propietate elektrikoak aldatzeko, beste elementu batzuekin konbinatzen dira. Horrela, kristalean “ezpurutasunak” sartzen dira. Ezpurutasunei dopatzaileak deritze eta prozesuari dopaketa. Atomo dopatzaileek silizio atomo batzuk ordezten dituzte prozesu horretan. 
+Dopaturiko bi erdieroale mota dago:
+Alde batetik, N motako erdieroaleak daude. Horiek elektroiak soberan dituzte. Beraz, negatiboki daude kargatuta. Fosforoa (P) izan ohi da elementu dopatzailea.
+Bestetik, P motako erdieroaleak daude. Horiek elektroiak faltan dituzte eta positiboki  daude kargatuta. Kasu horretan elementu dopatzailea Boroa (B) izan ohi da.
+Zer lortzen dugu dopaketaren bidez? Elektroi askeen zein hutsuneen kopurua handitzean, eroankortasun elektrikoa lortuko dugu.
+
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red-dopado.png)
+
+P eta N erdieroaleak konbinatuz, P-N erdieroaleen juntura lortzen da. P-N junturak korronte elektrikoa noranzko bakar batean uzten du zirkulatzen. 
+Eta zertarako erabiltzen dira P-N junturak? Diodoak eta transistoreak fabrikatzeko, esaterako.
+
+### 4. Transistorea
+
+Gaur egungo elektronikan oinarrizko osagaia da transistorea eta kommutadore elektronikoak, ate logikoak, memoriak eta beste dispositibo asko fabrikatzen dira elementu horrekin. Industria mikroelektronikoan gehien erabiltzen den transistorea MOSFET transistorea da. Izan ere, mikrotxipak MOSFET transistoreekin fabrikatzen dira.
+
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/Transistores.png)
+
+Transistoreak seinale elektronikoak kommutatu (zirkuitua ireki edo itxi) edo anplifikatu egiten ditu.
+
+MOSFET transistorearen egitura honakoa da: Metal-oxido, P eta N erdieroaleen konbinazioaz osatzen da transistorea. 
+
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/mosfet.png)
+
+MOSFET transistorearen 3D modeloa deskarga eta azter dezakezu FreeCad programaren bidez.
+
+Transistorea mikrotxipa eta elektronika digitaren oinarria da. Hurrengo mailan dauden ate logikoak transistorez  osatuta daude . Irudian  NAND ate logikoaren egitura azaltzen da.
+
+### 5. Ate logikoak
+
+### 6. Mikroprozesadorea
+
+### 7. Softwarea
