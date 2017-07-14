@@ -72,7 +72,7 @@ Azpiko irudian, silizio atomoaren egitura adierazten da.
 
 Silizioaren egitura honako hau da: atomoaren nukleoan 14 protoi eta 14 neutroi daude; kanpoaldean, P motako 4 orbital daude eta orbital bakoitzak elektroi-libre bana du. Silizio atomoak libre dituen lau elektroi horiek erraz partekatuko ditu beste atomo batzuekin.
 
-Silizio atomoaren [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/si-atom.fcstd) deskargatu eta zabal dezakezu FreeCad erabilita.
+Silizio atomoaren [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/si-atom.fcstd?raw=true) deskargatu eta zabal dezakezu FreeCad erabilita.
 
 ### 2. Materialak. Silizio-kristalak
 
@@ -88,7 +88,7 @@ Kristalaren oinarrizko egitura errepikatu egiten da hiru dimentsioetan, kristal 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red3.png)
 Egoera solidoaren fisikak aztertzen ditu material solidoak.
 
-Kristal sarearen [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/si-5-atoms.fcstd) deskarga eta zabal dezakezu FreeCad erabilita.
+Kristal sarearen [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/si-5-atoms.fcstd?raw=true) deskarga eta zabal dezakezu FreeCad erabilita.
 
 ### 3. Erdieroaleak
 
