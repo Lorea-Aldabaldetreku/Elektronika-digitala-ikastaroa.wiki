@@ -116,7 +116,7 @@ MOSFET transistorearen egitura honakoa da: Metal-oxido, P eta N erdieroaleen kon
 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/mosfet.png)
 
-MOSFET transistorearen [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/CMOS.FCStd) deskarga eta azter dezakezu FreeCad programaren bidez.
+MOSFET transistorearen 3D modeloa [CMOS.FCStd](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/CMOS.FCStd) deskarga eta azter dezakezu FreeCad programaren bidez.
 
 Transistorea mikrotxipa eta elektronika digitaren oinarria da. Hurrengo mailan dauden ate logikoak transistorez  osatuta daude . Irudian  NAND ate logikoaren egitura azaltzen da.
 
