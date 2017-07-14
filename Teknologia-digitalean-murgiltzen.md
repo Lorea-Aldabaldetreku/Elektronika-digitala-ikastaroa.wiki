@@ -120,6 +120,8 @@ MOSFET transistorearen 3D modeloa [CMOS.FCStd](https://github.com/Lorea-Aldabald
 
 Transistorea mikrotxipa eta elektronika digitaren oinarria da. Hurrengo mailan dauden ate logikoak transistorez  osatuta daude . Irudian  NAND ate logikoaren egitura azaltzen da.
 
+![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/Esquema-NAND-5400.png)
+
 ### 5. Ate logikoak
 
 ### 6. Mikroprozesadorea
