@@ -72,7 +72,7 @@ Azpiko irudian, silizio atomoaren egitura adierazten da.
 
 Silizioaren egitura honako hau da: atomoaren nukleoan 14 protoi eta 14 neutroi daude; kanpoaldean, P motako 4 orbital daude eta orbital bakoitzak elektroi-libre bana du. Silizio atomoak libre dituen lau elektroi horiek erraz partekatuko ditu beste atomo batzuekin.
 
-Silizio atomoaren 3D modeloa deskargatu eta zabal dezakezu FreeCad erabilita.
+Silizio atomoaren [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/si-atom.fcstd) deskargatu eta zabal dezakezu FreeCad erabilita.
 
 ### 2. Materialak. Silizio-kristalak
 
@@ -88,7 +88,7 @@ Kristalaren oinarrizko egitura errepikatu egiten da hiru dimentsioetan, kristal 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red3.png)
 Egoera solidoaren fisikak aztertzen ditu material solidoak.
 
-Kristal sarearen 3D modeloa deskarga eta zabal dezakezu FreeCad erabilita.
+Kristal sarearen [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/si-5-atoms.fcstd) deskarga eta zabal dezakezu FreeCad erabilita.
 
 ### 3. Erdieroaleak
 
@@ -116,7 +116,7 @@ MOSFET transistorearen egitura honakoa da: Metal-oxido, P eta N erdieroaleen kon
 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/mosfet.png)
 
-MOSFET transistorearen 3D modeloa deskarga eta azter dezakezu FreeCad programaren bidez.
+MOSFET transistorearen [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/FreeCad/CMOS.FCStd) deskarga eta azter dezakezu FreeCad programaren bidez.
 
 Transistorea mikrotxipa eta elektronika digitaren oinarria da. Hurrengo mailan dauden ate logikoak transistorez  osatuta daude . Irudian  NAND ate logikoaren egitura azaltzen da.
 
