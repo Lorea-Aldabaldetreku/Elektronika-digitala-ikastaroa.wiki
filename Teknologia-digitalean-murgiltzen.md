@@ -13,7 +13,7 @@ Sare digitalek edozein motatako seinaleekin egiten dute lan, eta hori abantaila 
 Digital bihur dezakegu edozein seinale analogiko eta alderantziz, edozein seinale digital analogiko.
 
 
-Aro digitalean gaude! Zenbakiak besterik ez! Pitagorikoak harro egongo lirakete! Zuzen zeuden!!! :-)
+Aro digitalean gaude! Zenbakiak besterik ez! [Pitagorikoak](https://eu.wikipedia.org/wiki/Eskola_pitagorikoa) harro egongo lirakete! Zuzen zeuden!!! :-)
 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/1200px-Bronnikov_gimnpifagoreizev.jpg)
 Esan bezala, zirkuitu elektroniko digitalak mikrotxipen barnean daude eta zenbakiak aldatu, gorde eta garraiatu egiten dituzte. Zirkuitu horien funtzionamendua oso sinplea da: zenbakiak zirkuitura iritsiko dira; barnean zenbaki horiek aldatu, gorde eta garraiatu egingo dira eta azkenik, beste zenbaki batzuk irtengo dira zirkuitutik.
@@ -38,7 +38,7 @@ Edozein aparatu elektronikok zirkuitu elektronikoak dauzka barnean. Hainbat osag
 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/producto-cto-electronico.png)
 
-Osagai elektroniko horien artean, zirkuitu integratuak edo mikrotxipak daude. Mikrotxipa XX. mendeko asmakizun teknologiko inportanteena da, egungo garapen teknologikoa txipari esker eman baita. 
+Osagai elektroniko horien artean, zirkuitu integratuak edo [mikrotxipak](https://eu.wikipedia.org/wiki/Txip) daude. Mikrotxipa XX. mendeko asmakizun teknologiko inportanteena da, egungo garapen teknologikoa txipari esker eman baita. 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/cto-electronico-microchip.png)
 Baina, nolakoak dira txipak? Eta zer dute txipek barnean? Txipa “Kapsulatu” izeneko plastikozko karkasa batek estali eta babestu egiten du. Karkasa edo gorputz horretatik burdinazko hankatxoak ateratzen dira. Hankatxo horiek lotuta daude txiparen gorputzarekin kupre pizten bidez eta hankatxoak PCB plakan soltatuta daude. 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/microchip-microchip-interior.png)
