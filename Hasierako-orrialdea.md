@@ -4,4 +4,4 @@ Ikastaro hau Juan Gonzalez (Obijuan) maixuaren [ikastaroan](https://github.com/O
 
 Elektronika digitala ikastaroan, zure txipak diseinatzen ikasiko duzu erreminta libreak erabiliz.
 
-IceZum Alhambra FPGA plaka askea erabiliko dugu horretarako, baita Icestudio zirkuituak diseinatzeko erreminta librea ere. 
+IceZum Alhambra FPGA plaka askea erabiliko dugu horretarako, baita Icestudio zirkuituak diseinatzeko tresna librea ere. 
