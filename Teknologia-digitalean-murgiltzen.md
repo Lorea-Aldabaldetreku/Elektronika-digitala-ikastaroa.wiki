@@ -93,15 +93,21 @@ Kristal sarearen [3D modeloa](https://github.com/Lorea-Aldabaldetreku/Elektronik
 ### 3. Erdieroaleak
 
 Silizio-kristal puruak isolatzaileak dira, hau da, ez dute korronte elektrikoa eroaten uzten. Kristalaren elektroi guztiak konpartitu egiten dira ondoko atomoekin eta ez dago mugitzeko karga askerik. Ondorioz, ez da korronte elektrikorik sortuko.
+
 Silizio-kristalen propietate elektrikoak aldatzeko, beste elementu batzuekin konbinatzen dira. Horrela, kristalean “ezpurutasunak” sartzen dira. Ezpurutasunei dopatzaileak deritze eta prozesuari dopaketa. Atomo dopatzaileek silizio atomo batzuk ordezten dituzte prozesu horretan. 
+
 Dopaturiko bi erdieroale mota dago:
+
 Alde batetik, N motako erdieroaleak daude. Horiek elektroiak soberan dituzte. Beraz, negatiboki daude kargatuta. Fosforoa (P) izan ohi da elementu dopatzailea.
+
 Bestetik, P motako erdieroaleak daude. Horiek elektroiak faltan dituzte eta positiboki  daude kargatuta. Kasu horretan elementu dopatzailea Boroa (B) izan ohi da.
+
 Zer lortzen dugu dopaketaren bidez? Elektroi askeen zein hutsuneen kopurua handitzean, eroankortasun elektrikoa lortuko dugu.
 
 ![](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/blob/master/Irudiak/Elektronika_digitalean_murgiltzen/si-red-dopado.png)
 
 P eta N erdieroaleak konbinatuz, P-N erdieroaleen juntura lortzen da. P-N junturak korronte elektrikoa noranzko bakar batean uzten du zirkulatzen. 
+
 Eta zertarako erabiltzen dira P-N junturak? Diodoak eta transistoreak fabrikatzeko, esaterako.
 
 ### 4. Transistorea
