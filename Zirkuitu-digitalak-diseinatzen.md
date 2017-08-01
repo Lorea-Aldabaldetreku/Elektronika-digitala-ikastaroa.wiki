@@ -1,1 +1,1 @@
-## Zenbaki-sistemak
+## 1. Zenbaki-sistemak
