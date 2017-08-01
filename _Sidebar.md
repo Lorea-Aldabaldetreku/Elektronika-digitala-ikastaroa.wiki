@@ -11,4 +11,4 @@
       *  5.maila: Ate logikoak
       *  6.maila: Mikroprozesadorea
       *  7.maila: Softwarea
-## [Zirkuitu digitalak diseinatzen](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/wiki/Zirkuitu-digitalak-diseinatzen)
+## B. [Zirkuitu digitalak diseinatzen](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/wiki/Zirkuitu-digitalak-diseinatzen)
