@@ -6,6 +6,3 @@
       *  [2.maila: Materialak](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/wiki/Teknologia-digitalean-murgiltzen#2-materialak-silizio-kristalak)
       *  [3.maila: Erdieroaleak](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/wiki/Teknologia-digitalean-murgiltzen#3-erdieroaleak)
       *  [4.maila: Transistorea](https://github.com/Lorea-Aldabaldetreku/Elektronika-digitala-ikastaroa/wiki/Teknologia-digitalean-murgiltzen#4-transistorea)
-      *  5.maila: Ate logikoak
-      *  6.maila: Mikroprozesadorea
-      *  7.maila: Softwarea
